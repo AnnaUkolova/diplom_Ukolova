@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34902.97
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Правильное питание 1", "Правильное питание 1.csproj", "{5559B919-D68C-41F4-8A0C-4768B9B12054}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5559B919-D68C-41F4-8A0C-4768B9B12054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5559B919-D68C-41F4-8A0C-4768B9B12054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5559B919-D68C-41F4-8A0C-4768B9B12054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5559B919-D68C-41F4-8A0C-4768B9B12054}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB28EB5C-FD7A-4789-94DB-39395A5DEA8A}
+	EndGlobalSection
+EndGlobal
